@@ -1,7 +1,19 @@
-| Iteration   | Due Date | Features Included                  |
-| ----------- | -------- | -----------------------------------|
-| Iteration 0 |  10/20       | Testing, Documentation, Cleanup, Updating Actions    |
-| Iteration 1 |   10/27      | Calendar, Email, Generating Docs                  |
-| Iteration 2 |          |                                    |
-| Iteration 3 |          |                                    |
-| Backlog     |  ?????   | Docker                             |
+TODO: DEADLINE = 10/31
+
+Satwika:
+- Doc Gen
+- 20 Tests
+
+General:
+- Make Poster 1
+- Demo with TA (whenever released)
+- Fill out rubric table
+   - fill out google form
+   - add google form responses to the table
+- Update README.md
+   - General Badges
+   - Zenodo Badges
+   - What's New?
+   - Presentation Video??????
+   - Draw architecture diagrams/system diagrams
+   - Update future improvements
