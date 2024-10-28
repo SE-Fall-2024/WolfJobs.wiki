@@ -5,18 +5,17 @@ Satwika:
 - 20 Tests
 
 General:
-- Make Poster 1
-- Demo with TA (whenever released)
-- Fill out rubric table
+- Make Poster 1: All
+- Demo with TA (whenever released): All
+- Fill out rubric table: All
    - fill out google form
    - add google form responses to the table
 - Update README.md
-   - General Badges
-   - Zenodo Badges
-   - What's New?
-   - Presentation Video??????
-   - Draw architecture diagrams/system diagrams
-   - Update future improvements
-   - make a release when done
-   - new functionality video
-   - update with images and video permalinks
+   - General Badges: HE
+   - Zenodo Badges: NC
+   - What's New?: Each their own
+   - Presentation Video: ???
+   - Draw architecture diagrams/system diagrams: NC
+   - Update future improvements: HE
+   - make a release when done: NC
+   - update with images and video permalinks: NC/HE
