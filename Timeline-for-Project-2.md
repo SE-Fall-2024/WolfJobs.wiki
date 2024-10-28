@@ -17,3 +17,4 @@ General:
    - Presentation Video??????
    - Draw architecture diagrams/system diagrams
    - Update future improvements
+   - make a release when done
