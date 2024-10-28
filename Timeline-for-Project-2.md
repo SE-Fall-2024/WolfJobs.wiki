@@ -19,3 +19,4 @@ General:
    - Update future improvements
    - make a release when done
    - new functionality video
+   - update with images and video permalinks
