@@ -2,7 +2,7 @@ TODO: DEADLINE = 10/31
 
 Satwika:
 - [ ] Doc Gen
-- [ ] 20 Tests
+- [x] 20 Tests
 
 General:
 - [ ] Make Poster 1: All
