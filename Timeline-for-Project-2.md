@@ -1,14 +1,14 @@
 TODO: DEADLINE = 10/31
 
 Satwika:
-- [ ] Doc Gen
+- [x] Doc Gen
 - [x] 20 Tests
 
 General:
 - [ ] Make Poster 1: All
 - [ ] Demo with TA (whenever released): All
 - [ ] Fill out rubric table: All
-   - [ ] fill out google form
+   - [X] fill out google form
    - [ ] add google form responses to the table
 - [ ] Update README.md
    - [x] General Badges: HE
