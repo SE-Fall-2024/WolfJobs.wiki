@@ -5,7 +5,7 @@ Satwika:
 - [x] 20 Tests
 
 General:
-- [ ] Make Poster 1: All
+- [x] Make Poster 1: All
 - [ ] Demo with TA (whenever released): All
 - [ ] Fill out rubric table: All
    - [X] fill out google form
