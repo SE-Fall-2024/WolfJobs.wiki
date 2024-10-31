@@ -1,5 +1,0 @@
-| Action Name         |   YML File Name   |                                                                                                                                      Description |
-|---------------------|:-----------------:|-------------------------------------------------------------------------------------------------------------------------------------------------:|
-| daily-build-checker | build-checker.yml |                                                          Checks out the the master branch, installs/builds, runs coverage and uploads to CodeCov |
-| prettier-check      |    prettier.yml   | Runs the prettier code formatter on all backend and frontend code, will fail if there are errors, and on failure, will fix the formatting issues |
-|                     |                   |                                                                                                                                                  |
